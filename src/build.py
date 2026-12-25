@@ -21,6 +21,7 @@ html=f'''<!DOCTYPE html>
 <style>
 {d('style.css')}
 </style>
+<script src="progress.js"></script>
 </head>
 <body>
 <div id="app"></div>

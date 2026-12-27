@@ -21,7 +21,7 @@ html=f'''<!DOCTYPE html>
 <style>
 {d('style.css')}
 </style>
-<script src="progress.js"></script>
+<script src="progress.js?v={int(__import__('time').time())}"></script>
 </head>
 <body>
 <div id="app"></div>

@@ -97,8 +97,8 @@ const defState=()=>({v:1,ts:0,cleared:{},zones:{},boss:{won:false,final:false,tr
 let st=(function(){let loc=null;try{const j=JSON.parse(localStorage.getItem(LS));if(j&&j.v===1)loc=j;}catch(e){}
   /* progress.js 帶來的雲端進度：比瀏覽器裡的新就用它 */
   const seed=window.SWC_SEED;if(seed&&seed.v===1){let used='';try{used=localStorage.getItem(LS+'-seed')||'';}catch(e){}
-    /* 每份 progress.js 只套用一次：第一次打開就用它，之後照這台瀏覽器自己的進度 */
-    if(used!==String(seed.ts)){try{localStorage.setItem(LS+'-seed',String(seed.ts));localStorage.setItem(LS,JSON.stringify(seed));}catch(e){}return Object.assign(defState(),seed);}}
+    /* 每份 progress.js 只套用一次；瀏覽器裡的進度比它舊時也會套用（12/27 修：舊的暫存讓新進度沒套上） */
+    if(used!==String(seed.ts)||!loc||!(loc.ts>=seed.ts)){try{localStorage.setItem(LS+'-seed',String(seed.ts));localStorage.setItem(LS,JSON.stringify(seed));}catch(e){}return Object.assign(defState(),seed);}}
   return loc?Object.assign(defState(),loc):defState();})();
 if(st.day.d!==today())st.day={d:today(),wb:false,ticket:false};
 function purgeGone(){try{Object.keys(st.wrong||{}).forEach(k=>{const e=st.wrong[k];if(e&&e.k==='i'&&!itemByKey[e.key])delete st.wrong[k];});}catch(_){}}

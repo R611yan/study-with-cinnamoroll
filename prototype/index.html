@@ -412,7 +412,7 @@ i.wn{display:inline-block;width:1.15em;height:1.15em;vertical-align:-.2em;margin
 .xtra{display:inline-block;font-size:11px;font-weight:600;background:#eef3ff;color:#5b6fb3;border-radius:8px;padding:1px 7px;margin-left:6px;vertical-align:1px}
 
 </style>
-<script src="progress.js"></script>
+<script src="progress.js?v=1798348269"></script>
 </head>
 <body>
 <div id="app"></div>
@@ -2937,10 +2937,17 @@ const LS='cinna-es-v1';
 const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');};
 const defState=()=>({v:1,ts:0,cleared:{},zones:{},boss:{won:false,final:false,tries:0},wrong:{},day:{d:today(),wb:false,ticket:false},auto:true,resume:null,stats:{a:0,c:0}});
 let st=(function(){let loc=null;try{const j=JSON.parse(localStorage.getItem(LS));if(j&&j.v===1)loc=j;}catch(e){}
-  /* progress.js 帶來的雲端進度：比瀏覽器裡的新就用它 */
-  const seed=window.SWC_SEED;if(seed&&seed.v===1){let used='';try{used=localStorage.getItem(LS+'-seed')||'';}catch(e){}
-    /* 每份 progress.js 只套用一次：第一次打開就用它，之後照這台瀏覽器自己的進度 */
-    if(used!==String(seed.ts)){try{localStorage.setItem(LS+'-seed',String(seed.ts));localStorage.setItem(LS,JSON.stringify(seed));}catch(e){}return Object.assign(defState(),seed);}}
+  /* progress.js 帶來的 Claude 版進度。12/27 修：不看時間，看內容——
+     progress.js 裡有學完的小段是這台瀏覽器沒有的，就把兩邊合起來（學完的、錯題、單字都取聯集），什麼都不丟。 */
+  const seed=window.SWC_SEED;
+  if(seed&&seed.v===1){
+    const lc=(loc&&loc.cleared)||{};const behind=Object.keys(seed.cleared||{}).some(k=>!lc[k]);
+    if(!loc||behind){
+      const m=JSON.parse(JSON.stringify(seed));
+      if(loc){['cleared','wrong','vocab','zones','zseen','weak','wk','tz','xSeen','wkSeen'].forEach(f=>{const a=loc[f];if(a&&typeof a==='object'){m[f]=m[f]||{};Object.keys(a).forEach(k=>{if(!(k in m[f]))m[f][k]=a[k];});}});
+        m.ts=Math.max(seed.ts||0,loc.ts||0);}
+      try{localStorage.setItem(LS+'-seed',String(seed.ts));localStorage.setItem(LS,JSON.stringify(m));}catch(e){}
+      return Object.assign(defState(),m);}}
   return loc?Object.assign(defState(),loc):defState();})();
 if(st.day.d!==today())st.day={d:today(),wb:false,ticket:false};
 function purgeGone(){try{Object.keys(st.wrong||{}).forEach(k=>{const e=st.wrong[k];if(e&&e.k==='i'&&!itemByKey[e.key])delete st.wrong[k];});}catch(_){}}

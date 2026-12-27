@@ -35,6 +35,8 @@ html=f'''<!DOCTYPE html>
 {d('data_qa.js')}
 {d('data_memo.js')}
 {d('data_dict.js')}
+{d('data_weak.js')}
+{d('data_exam.js')}
 </script>
 <script>
 {eng}

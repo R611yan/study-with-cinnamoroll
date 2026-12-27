@@ -355,3 +355,46 @@ i.wn{display:inline-block;width:1.15em;height:1.15em;vertical-align:-.2em;margin
 .cdf{display:block;text-align:left;font-size:13px;color:#a65b82;margin:10px 0 0}.cdf input{display:block;width:100%;box-sizing:border-box;margin-top:4px;padding:9px 12px;border:1.5px solid #f3c6dc;border-radius:12px;font-size:16px;font-family:inherit;color:#6b4a5c;background:#fff}
 .chips2{display:flex;flex-wrap:wrap;gap:6px}.chips2 .chip2{max-width:none}
 .cdh{display:block;font-size:11px;color:#b08aa0;margin-top:3px}
+
+/* 12/26 點框就唸（不放喇叭） */
+.tap{cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .15s,box-shadow .15s}
+.tap:active,.tap.saying{box-shadow:0 0 0 2px #bcdcff inset;background-color:#eef6ff}
+.bigrow.tap{border-radius:14px;padding:4px 8px}
+.passage p.tap{border-radius:10px;padding:2px 4px}
+.gbody td.tap,.gbody li.tap{border-radius:6px}
+.trow .es.saying{color:var(--pink-d)}
+/* 12/26 講義原文縮小成一兩行 */
+.src{padding:6px 10px;gap:2px 8px;margin-top:8px;display:flex;flex-direction:row;flex-wrap:wrap;align-items:baseline;text-align:left}
+.src>span{flex-basis:auto!important;font-size:11px}
+.src b{font-size:15px}
+.src>em{flex-basis:auto!important;font-size:13px;color:var(--ink2)}
+.src>small{flex-basis:auto!important;font-size:11px}
+.src .from{margin-left:auto}
+/* 12/26 分頁改成單獨頁面（6 個）＋我的弱點改版 */
+.tabs.six{width:min(560px,calc(100% - 16px));padding:5px 4px}
+.tabs.six button{flex:1;min-width:0;padding:3px 2px;font-size:11px}
+.tabs.six button.on{background:#ffe6f0;color:var(--pink-d);font-weight:700}
+@media (max-width:420px){.tabs.six button{font-size:10px}.tabs.six span .ic{width:24px;height:24px}}
+.tpage{min-height:55vh}
+.sec .ic{width:26px;height:26px;margin-right:6px;vertical-align:-6px}
+.wklist{display:flex;flex-direction:column;gap:12px;margin-top:10px}
+.wkrow{display:flex;align-items:center;gap:10px;padding:14px 14px!important}
+.wkx{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.wkx b{font-size:17px}
+.wkx small{color:var(--ink2);font-size:12.5px}
+.wkx .pb{display:block;height:7px;border-radius:6px;background:#f6e3ec;overflow:hidden}
+.wkx .pb i{display:block;height:100%;background:linear-gradient(90deg,#ffb6cf,#ff8fb4);border-radius:6px}
+.need{font-style:normal;background:#fff0c9;color:#9a6a12;border-radius:8px;padding:1px 6px;margin-right:6px;font-size:11px}
+.wkb{display:flex;gap:6px;flex:none}
+.rlink.pri{background:#ffd3e3;color:#b0386a}
+.wkdone{margin:16px 2px 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.wkdone b{width:100%;font-size:13px;color:var(--ink2)}
+.wkbox{background:#fff8ee;border-radius:12px;padding:10px 12px;margin:8px 0}
+.wkbox b{display:block;font-size:13px;color:var(--ink2);margin-bottom:4px}
+.wkbox ul{margin:0;padding-left:18px}.wkbox li{margin:3px 0;font-size:14px}
+.wkit{display:flex;flex-direction:column;padding:6px 8px;border-radius:10px}
+.wkit span{font-weight:700;color:var(--blue-d)}.wkit small{color:var(--ink2);font-size:12.5px}
+.mkbox{background:#fffdf7;border-radius:16px;padding:10px 14px;margin:10px auto;max-width:360px;text-align:left;box-shadow:0 4px 12px #e6b6cf44}
+.mkrow{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px dashed #f3d6e3}
+.mkrow:last-child{border:0}.mkrow b.ok{color:#3aa76d}.mkrow b.ng{color:#d4537e}
+.xtra{display:inline-block;font-size:11px;font-weight:600;background:#eef3ff;color:#5b6fb3;border-radius:8px;padding:1px 7px;margin-left:6px;vertical-align:1px}

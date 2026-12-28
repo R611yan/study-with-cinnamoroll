@@ -12,8 +12,8 @@ G('L5-T1','L5-T','講義裡還沒教到的','L3–L5 講義逐行對照後補上
  W('donde','（不是在問）在那裡的…，把兩句接起來','adv.','沒有重音。問「哪裡」才寫 dónde'),
  S('En el despacho de abogados donde trabaja Mercedes.','在 Mercedes 工作的那間律師事務所。','donde','不是在問，所以 donde 沒有重音'),
  S('¿Dónde trabaja Mercedes?','Mercedes 在哪裡工作？','Dónde','在問「哪裡」，dónde 要有重音'),
- S('¿Por quién pregunta?','他在找誰？','quién','preguntar por＋人＝找某人、問候某人'),
- S('Pepe pregunta por tu mamá.','Pepe 在問候你媽媽。','pregunta'),
+ Object.assign(S('¿Por quién pregunta?','他在找誰？','quién','preguntar por＋人＝找某人、問候某人'),{ctx:'情境：有人在門口按門鈴，說要找人。'}),
+ Object.assign(S('Pepe pregunta por tu mamá.','Pepe 在問候你媽媽。','pregunta','同一句話，情境不同意思就不同'),{ctx:'情境：Pepe 打電話來，問你媽媽最近好不好。'}),
  S('¡Hacer pellas!','翹課！','pellas','西班牙口語；講義酒吧那格：¿Qué quieres hacer luego? ¡Hacer pellas!'),
  W('domicilio','住址','n.m.','＝dirección；資料表寫 Dirección／domicilio'),
  S('¿Qué domicilio tienes?','你的住址是什麼？','domicilio'),
@@ -114,12 +114,37 @@ const XPAIR=[
  ['menor','menores','n','年幼的 → 複數'],['padre','padres','n','父親 → 父母'],['profesor','profesores','n','老師 → 老師們'],
  ['universidad','universidades','n','大學 → 複數'],['español','españoles','n','西班牙人 → 複數'],['tía','tías','n','阿姨 → 阿姨們'],
  ['médico','hospital|clínica','j','醫生 → 醫院'],['enfermero','hospital|clínica','j','護理師 → 醫院'],
- ['profesor','escuela|colegio|universidad|academia','j','老師 → 學校'],['camarero','bar|restaurante|cafetería','j','服務生 → 酒吧、餐廳'],
- ['secretario','oficina','j','秘書 → 辦公室'],['dependiente','tienda','j','店員 → 商店'],
+ ['profesor','escuela|colegio|universidad|academia|academia de lenguas','j','老師 → 學校（escuela）、中小學（colegio）、大學（universidad）、語言學校（academia）'],['camarero','bar|restaurante|cafetería','j','服務生 → 酒吧、餐廳'],
+ ['secretario','oficina','j','秘書 → 辦公室'],['dependiente','tienda|librería|frutería|tetería','j','店員 → 商店（書店、水果店、茶館）'],
  ['periodista','periódico|televisión|radio','j','記者 → 報社、電視台'],['abogado','despacho de abogados|despacho','j','律師 → 律師事務所'],
  ['azafata','avión','j','空服員 → 飛機'],['actor','cine|teatro|televisión','j','演員 → 電影、劇場'],
- ['ama de casa','casa','j','家庭主婦 → 家'],['oficinista','oficina|banco|empresa','j','上班族 → 辦公室'],['maestro','colegio|escuela','j','小學老師 → 學校']
+ ['ama de casa','casa','j','家庭主婦 → 家'],['oficinista','oficina|banco|empresa|compañía','j','上班族 → 辦公室'],['maestro','colegio|escuela','j','中小學老師 → 學校（escuela）、中小學（colegio）'],
+ /* 12/27 23:59：對照 L3 講義第 1 頁職業與工作地點表補上的 */
+ ['comercial','empresa|compañía','j','業務人員 → 公司'],['jefe','oficina|despacho|empresa|compañía','j','老闆 → 辦公室、公司'],['director','escuela|colegio|universidad|academia|academia de lenguas|oficina|despacho|empresa|compañía|cine|teatro|televisión','j','校長 → 學校；經理 → 辦公室、公司；導演 → 電影、劇院'],['jubilado','casa|en casa','j','退休的人 → 家'],
+ /* 反過來：給工作地點，寫職業（同一個地點的職業、男女寫法都算對） */
+ ['hospital','médico|médica|enfermero|enfermera|doctor|doctora','p','醫院 → 醫生、護理師'],
+ ['clínica','médico|médica|enfermero|enfermera|doctor|doctora','p','診所 → 醫生、護理師'],
+ ['oficina','secretario|secretaria|oficinista|jefe|jefa|director|directora','p','辦公室 → 秘書、上班族、老闆'],
+ ['banco','oficinista','p','銀行 → 上班族'],
+ ['empresa','oficinista|comercial|jefe|jefa|director|directora','p','公司 → 上班族、業務人員、老闆'],['compañía','oficinista|comercial|jefe|jefa|director|directora','p','公司 → 上班族、業務人員、老闆'],
+ ['tienda','dependiente|dependienta','p','商店 → 店員'],
+ ['bar','camarero|camarera','p','酒吧 → 服務生'],['restaurante','camarero|camarera','p','餐廳 → 服務生'],['cafetería','camarero|camarera','p','咖啡廳 → 服務生'],
+ ['periódico','periodista','p','報社 → 記者'],['radio','periodista','p','廣播電台 → 記者'],
+ ['televisión','periodista|actor|actriz|director|directora','p','電視台 → 記者、演員'],
+ ['cine','actor|actriz|director|directora','p','電影 → 演員'],['teatro','actor|actriz|director|directora','p','劇院 → 演員'],
+ ['escuela','profesor|profesora|maestro|maestra|director|directora','p','學校 → 老師'],['colegio','profesor|profesora|maestro|maestra|director|directora','p','中小學 → 老師'],
+ ['universidad','profesor|profesora|director|directora','p','大學 → 老師、教授'],['academia','profesor|profesora|director|directora','p','語言學校 → 老師'],['academia de lenguas','profesor|profesora|director|directora','p','語言學校 → 老師'],['librería','dependiente|dependienta','p','書店 → 店員'],['frutería','dependiente|dependienta','p','水果店 → 店員'],['tetería','dependiente|dependienta|camarero|camarera','p','茶館 → 店員、服務生'],
+ ['despacho de abogados','abogado|abogada','p','律師事務所 → 律師'],['despacho','jefe|jefa|abogado|abogada|director|directora','p','（個人）辦公室 → 老闆、律師'],
+ ['avión','azafata|azafato','p','飛機 → 空服員'],
+ ['casa','ama de casa|jubilado|jubilada','p','家 → 家庭主婦、退休的人']
 ];
+/* 12/28 01:51：單數↔複數、男↔女 兩個方向都考（原本只有單數 → 複數、男 → 女） */
+(function(){const PLB={padres:'padre|madre',hijos:'hijo|hija',tíos:'tío|tía',sobrinos:'sobrino|sobrina',abuelos:'abuelo|abuela',nietos:'nieto|nieta',hermanos:'hermano|hermana'};
+  const add=[];const seen={};
+  XPAIR.forEach(x=>{if(x[2]==='n'){const b=x[1];if(seen['s'+b])return;seen['s'+b]=1;add.push([b,PLB[b]||x[0],'s',x[3].replace(/(.+) → (.+)/,'$2 → $1')]);}
+    if(x[2]==='g'){const b=x[1];const k='f'+b;if(seen[k]){seen[k][1]+='|'+x[0];return;}const e=[b,x[0],'f',x[3]];seen[k]=e;add.push(e);}});
+  add.forEach(e=>XPAIR.push(e));})();
+
 /* 個人資料：[欄位, 中文, 正確答案(| 分開的都算對)] */
 const XINFO=[
  ['Profesión / trabajo','職業','médica'],

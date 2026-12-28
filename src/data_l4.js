@@ -8,7 +8,7 @@ G('L4-1a','L4-1','Presentarse 與 identificarse','L4 講義第 1 頁',[
  S('Tú te presentas.','你介紹你自己。','presentas'),
  S('Él se presenta.','他介紹他自己。','presenta','él／usted 都用 se presenta','Él/usted se presenta'),
  W('preguntar por','詢問（某人）','v.','Pepe pregunta por tu mamá'),
- S('Pepe pregunta por tu mamá.','Pepe 在問你媽媽的事（找你媽媽）。','pregunta'),
+ Object.assign(S('Pepe pregunta por tu mamá.','Pepe 在找你媽媽。','pregunta','preguntar por＋人：在門口問人在不在＝找；問人好不好＝問候'),{ctx:'情境：Pepe 站在你家門口，問你媽媽在不在。'}),
  W('identificarse','表明身分','v. pron.'),
  S('¿Eres María?','你是瑪麗亞嗎？','Eres'),
  S('Sí, soy yo.','是，就是我。','yo'),

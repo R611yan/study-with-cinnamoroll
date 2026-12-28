@@ -176,7 +176,7 @@ P('Pablo y Lucía','Pablo es ingeniero. Trabaja en una oficina en el piso segund
   ['¿Dónde trabaja Lucía?',['En un colegio','En un banco','En un bar'],1],
   ['¿De dónde es Lucía?',['De Taipéi','De Madrid','De la calle Goya'],1]],3);
 P('Elena y Tomás','Elena es profesora. Trabaja en un colegio. Elena es española. Su amigo Tomás es estudiante. Tomás estudia Derecho en la universidad. Tomás vive en la calle Goya, número 3, piso segundo.',
- 'Elena 是老師。她在一所學校工作。Elena 是西班牙人。她的朋友 Tomás 是學生。Tomás 在大學讀法律。Tomás 住在 Goya 街 3 號 2 樓。',
+ 'Elena 是老師。她在一所中小學工作。Elena 是西班牙人。她的朋友 Tomás 是學生。Tomás 在大學讀法律。Tomás 住在 Goya 街 3 號 2 樓。',
  [['¿Dónde trabaja Elena?',['En un colegio','En un hospital','En una oficina'],0],
   ['¿Qué estudia Tomás?',['Medicina','Derecho','Periodismo'],1],
   ['¿En qué piso vive Tomás?',['En el piso primero','En el piso segundo','En el piso tercero'],1]],3);

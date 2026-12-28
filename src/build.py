@@ -30,6 +30,7 @@ html=f'''<!DOCTYPE html>
 {d('data_l4.js')}
 {d('data_l5.js')}
 {d('data_l12.js')}
+{d('data_gen.js')}
 {d('data_grammar.js')}
 {d('data_qw.js')}
 {d('data_qa.js')}

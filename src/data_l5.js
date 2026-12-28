@@ -72,7 +72,7 @@ G('L5-2c','L5-2','職業：dedicarse','L5 講義第 1 頁',[
  S('¿A qué te dedicas?','你從事什麼工作？（較正式）','dedicas'),
  S('Soy profesora.','我是老師。','Soy'),
  S('Me dedico a la enseñanza.','我從事教學工作。','dedico'),
- S('Me dedico a ser profesora.','我的工作是當老師。','profesora'),
+ Object.assign(S('Me dedico a ser profesora.','我的工作是當老師。','profesora','老師：profesor／profesora 是一般的老師（中學、大學都可以），maestro／maestra 偏中小學老師。這題四個都算對；講義和考試用 profesora 最安全。'),{alt:['profesor','maestra','maestro']}), /* 12/27 14:39 */
  S('¿Qué haces?','你做什麼工作？（較口語）','haces'),
  S('¿En qué trabajas?','你做什麼工作？','trabajas'),
  S('¿Qué trabajo tienes?','你有什麼工作？','trabajo'),
@@ -281,7 +281,7 @@ G('L5-7b','L5-7','del 和 al：縮寫規則','L5 講義第 3 頁',[
  S('la profesión del marido','先生的職業','del','de el → del ✓','profesión de el marido → profesión del marido'),
  S('Hablo al profesor.','我跟老師說話。','al','a el → al ✓','hablar a el profesor → hablar al profesor'),
  S('Hablo al profesor de español.','我跟西班牙文老師說話。','al'),
- W('maestro/a de colegio','學校老師','n.m./f.','Maestro/a de colegio／escuela'),
+ W('maestro/a de colegio','中小學老師','n.m./f.','Maestro/a de colegio／escuela'),
  S('Picasso es un maestro de la pintura.','畢卡索是繪畫大師。','maestro'),
  S('Pepe es mi maestro de Konfú.','Pepe 是我的功夫老師。','maestro','講義拼法：Konfú'),
  W('máster universitario','碩士學位','n.m.','Máster universitario')

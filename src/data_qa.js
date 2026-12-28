@@ -35,7 +35,7 @@ const QAPAIRS=[
 ];
 const QASEG={id:'QAS',cat:'QAS',lesson:3,gram:true,title:'問答配對',src:'問答配對（L1–L5 句型整理）',items:[]};
 (function(){
-  const QS=QAPAIRS;
+  const QS=QAPAIRS.concat(typeof GEN_QA!=='undefined'?GEN_QA:[]); /* 12/28：加講義裡的一問一答 */
   QS.forEach((p,pi)=>{
     const [q,qz,a,az,tr,g,noRev]=p;
     /* 看問句選回答 */

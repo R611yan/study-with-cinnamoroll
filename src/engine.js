@@ -124,9 +124,14 @@ let st=(function(){let loc=null;try{const j=JSON.parse(localStorage.getItem(LS))
   const seed=window.SWC_SEED;
   if(seed&&seed.v===1){
     const lc=(loc&&loc.cleared)||{};const behind=Object.keys(seed.cleared||{}).some(k=>!lc[k]);
-    if(!loc||behind){
+    /* 12/28：progress.js 換了新的一份（ts 比上次套用的新），也要合併一次，不然答對率這種新欄位帶不過來 */
+    let applied=0;try{applied=+localStorage.getItem(LS+'-seed')||0;}catch(e){}
+    const newer=(seed.ts||0)>applied;
+    if(!loc||behind||newer){
       const m=JSON.parse(JSON.stringify(seed));
-      if(loc){['cleared','wrong','vocab','zones','zseen','weak','wk','tz','xSeen','wkSeen'].forEach(f=>{const a=loc[f];if(a&&typeof a==='object'){m[f]=m[f]||{};Object.keys(a).forEach(k=>{if(!(k in m[f]))m[f][k]=a[k];});}});
+      if(loc){['cleared','wrong','vocab','zones','zseen','weak','wk','tz','xSeen','wkSeen','zlv'].forEach(f=>{const a=loc[f];if(a&&typeof a==='object'){m[f]=m[f]||{};Object.keys(a).forEach(k=>{if(!(k in m[f]))m[f][k]=a[k];});}});
+        /* 答對率：同一格兩邊都有，留做比較多題的那一份 */
+        const la=loc.acc||{};m.acc=m.acc||{};Object.keys(la).forEach(k=>{const x=la[k],y=m.acc[k];if(!y||(x&&x.n>y.n))m.acc[k]=x;});
         m.ts=Math.max(seed.ts||0,loc.ts||0);}
       try{localStorage.setItem(LS+'-seed',String(seed.ts));localStorage.setItem(LS,JSON.stringify(m));}catch(e){}
       return Object.assign(defState(),m);}}

@@ -90,9 +90,9 @@ GA('R2','G2-1','國籍形容詞的陰陽性','L2 講義 Pág 19：Adjetivos de n
  S('Soy taiwanesa.','我是台灣人（女生說）。','taiwanesa'),
  Q('María es ＿＿＿.','María 是西班牙人。',['española','español','españolo','españoles'],0,['✓ 子音結尾 español → 陰性加 a：española。','español 是陽性，María 是女生。','沒有這個字，子音結尾直接加 a。','españoles 是陽性複數。']),
  Q('Ella es ＿＿＿.','她是英國人。',['inglesa','inglésa','inglés','ingles'],0,['✓ inglés → inglesa，重音符號拿掉。','變陰性後重音會落在 -le-，不用再寫重音符號。','inglés 是陽性。','陽性要有重音符號：inglés。']),
- Q('Él es ＿＿＿.','他是美國人。',['estadounidense','estadounidensa','estadounidenso','estadounidenses'],0,['✓ -e 結尾男女同形。','-e 結尾不會變成 -a。','-e 結尾沒有 -o 的形。','這是複數。']),
+ Q('Él es ＿＿＿.','他是美國人。',['estadounidense','estadounidensa','estadounidenso','estadounidenses'],0,['✓ -e 結尾男女同形。','-e 結尾不會變成 -a。','-e 結尾沒有 -o 的形。','estadounidenses 是複數；él 只有一個人 → estadounidense。']),
  Q('Mi mamá es ＿＿＿.','我媽媽是日本人。',['japonesa','japonés','japónesa','japoneso'],0,['✓ japonés → japonesa（重音符號拿掉）。','japonés 是陽性。','重音符號位置錯，而且陰性不用寫。','沒有這個字。']),
- Q('Ellos son ＿＿＿.','他們是摩洛哥人。',['marroquíes','marroquíeses','marroquíos','marroquí'],0,['✓ -í 結尾複數加 -es：marroquíes。','多加了一次。','-í 結尾不會變 -o。','少了複數。']),
+ Q('Ellos son ＿＿＿.','他們是摩洛哥人。',['marroquíes','marroquíeses','marroquíos','marroquí'],0,['✓ -í 結尾複數加 -es：marroquíes。','多加了一次。','-í 結尾不會變 -o。','marroquí 是單數；ellos 是複數 → marroquíes。']),
 ]);
 RX('G2-1a',/\b(español|española|mexican[oa]|chin[oa]|taiwan[eé]s[a]?|ingl[eé]s[a]?|franc[eé]s[a]?|japon[eé]s[a]?|alem[aá]n[a]?|estadounidense|marroqu[ií])\b/i);
 
@@ -106,7 +106,7 @@ GA('R2','G2-2','ser：Soy ＋ 國籍／Soy de ＋ 地方','L2 講義 Pág 20：S
  Q('Yo ＿＿＿ de Taiwán.','我來自台灣。',['soy','eres','es','estoy'],0,['✓ yo → soy。','eres 是「你」。','es 是他／她。','estoy 是 estar（在／狀態），說來自哪裡用 ser。']),
  Q('Messi ＿＿＿ argentino.','Messi 是阿根廷人。',['es','eres','soy','está'],0,['✓ Messi＝他 → es。','eres 是「你」。','soy 是「我」。','國籍是身分，用 ser 不用 estar。']),
  Q('Soy ＿＿＿ España.','我來自西班牙。',['de','en','del','a'],0,['✓ Soy de＋國家。','en España 是「在西班牙」。','del＝de＋el，España 前面沒有 el。','a 是「到」。']),
- Q('「她是墨西哥人。」哪句錯？','',['Ella es de mexicana.','Ella es mexicana.','Ella es de México.','Es mexicana.'],0,['✓ 這句是錯的：國籍形容詞前面不加 de。','對的句子。','對的句子（de＋國家）。','對的句子（省略主詞）。'],'Ella es mexicana.'),
+ Q('「她是墨西哥人。」哪句錯？','',['Ella es de mexicana.','Ella es mexicana.','Ella es de México.','Es mexicana.'],0,['✓ 這句是錯的：國籍形容詞前面不加 de。','這句是對的（mexicana 陰性配 ella），題目要找錯的那句。','對的句子（de＋國家）。','對的句子（省略主詞）。'],'Ella es mexicana.'),
 ]);
 RX('G2-2a',/\b(soy|eres|es)\s+(de\s+)?[A-ZÁÉÍÓÚ]/);
 
@@ -130,10 +130,10 @@ GA('R2','G2-4','疑問詞：qué、cómo、dónde、cuánto','L2 講義：Cómo�
  S('¿Cuánto café quieres?','你要多少咖啡？','Cuánto'),
  S('¿Cuántos libros quieres?','你要幾本書？','Cuántos'),
  Q('¿＿＿＿ lenguas hablas?','你說幾種語言？',['Cuántas','Cuántos','Cuánta','Cuánto'],0,['✓ lenguas 是陰性複數 → cuántas。','cuántos 配陽性複數（libros）。','cuánta 配陰性單數（leche）。','cuánto 配陽性單數（café）。']),
- Q('¿＿＿＿ leche necesitas?','你需要多少牛奶？',['Cuánta','Cuánto','Cuántas','Cuántos'],0,['✓ leche 陰性單數（不可數）→ cuánta。','cuánto 配陽性單數。','複數，但 leche 是不可數單數。','陽性複數。']),
+ Q('¿＿＿＿ leche necesitas?','你需要多少牛奶？',['Cuánta','Cuánto','Cuántas','Cuántos'],0,['✓ leche 陰性單數（不可數）→ cuánta。','cuánto 配陽性單數。','複數，但 leche 是不可數單數。','cuántos 是陽性複數；leche 是陰性單數 → cuánta。']),
  Q('¿＿＿＿ te llamas?','你叫什麼名字？',['Cómo','Qué','Dónde','Cuánto'],0,['✓ 西文問名字用 cómo（你被怎麼稱呼）。','¿Qué te llamas? 是中文直翻，不對。','dónde 是「哪裡」。','cuánto 是「多少」。']),
  Q('¿De ＿＿＿ eres?','你是哪裡人？',['dónde','cómo','qué','cuánto'],0,['✓ 從哪裡 → de dónde。','de cómo 不是問句。','de qué 是「關於什麼／用什麼做的」。','de cuánto 是「多少的」。']),
- Q('¿＿＿＿ libros quieres?','你要幾本書？',['Cuántos','Cuántas','Cuánto','Cuánta'],0,['✓ libros 陽性複數 → cuántos。','cuántas 是陰性。','少了複數。','陰性單數。']),
+ Q('¿＿＿＿ libros quieres?','你要幾本書？',['Cuántos','Cuántas','Cuánto','Cuánta'],0,['✓ libros 陽性複數 → cuántos。','cuántas 是陰性。','cuánto 是單數；libros 是複數 → cuántos。','cuánta 是陰性單數；libros 是陽性複數 → cuántos。']),
 ]);
 RX('G2-4a',/¿\s*(cuánt[oa]s?|qué|cómo|dónde|de dónde)\b/i);
 
@@ -158,7 +158,7 @@ GA('R2','G2-6','querer、形容詞 vs 副詞','L2 講義：Querer、Más alto/de
  Q('Yo ＿＿＿ agua.','我想要水。',['quiero','quero','quieres','quiere'],0,['✓ yo → quiero（e→ie）。','少了 ie 的變化。','quieres 是「你」。','quiere 是他／她。']),
  Q('Quiero ＿＿＿ mi mamá.','我愛我媽媽。',['a','de','con','en'],0,['✓ querer 的對象是人 → 前面加 a。','de 是「的」。','con 是「和」。','en 是「在」。']),
  Q('María habla muy ＿＿＿.','María 講話很快。',['rápido','rápida','rápidos','rápidas'],0,['✓ 形容「講話」這個動作 → 副詞，不變化。','rápida 是形容詞，要形容 María 本人才用（María es rápida）。','複數形容詞。','陰性複數形容詞。']),
- Q('¿＿＿＿ comer pasta?','你想吃義大利麵嗎？',['Quieres','Quieren','Queres','Quiero'],0,['✓ 你 → quieres。','quieren 是「他們」。','少了 ie。','quiero 是「我」。']),
+ Q('¿＿＿＿ comer pasta?','你想吃義大利麵嗎？',['Quieres','Quieren','Queres','Quiero'],0,['✓ 你 → quieres。','quieren 是「他們」。','querer 的「你」是 quieres，e 要變 ie（queres 不是字）。','quiero 是「我」。']),
 ]);
 
 GA('R2','G2-7','數字 0–20','L2 講義 Pág 22：números',[
@@ -167,7 +167,7 @@ GA('R2','G2-7','數字 0–20','L2 講義 Pág 22：números',[
  Q('16 怎麼寫？','',['dieciséis','diez y seis','dieziseis','deciséis'],0,['✓ 連成一個字，有重音符號。','講義說明原本的來源，但寫的時候要連起來。','z 要變成 c，而且要有重音。','開頭是 dieci-。'],'dieciséis'),
  Q('14 怎麼寫？','',['catorce','cuatroce','catorze','cuatorce'],0,['✓ catorce。','跟 cuatro 不一樣，要背 catorce。','西文是 c 不是 z。','是 cat-，不是 cuat-。'],'catorce'),
  Q('12 怎麼寫？','',['doce','dosce','dieci dos','doze'],0,['✓ doce。','不是 dos＋ce。','11–15 有自己的字。','西文是 c 不是 z。'],'doce'),
- Q('18 怎麼寫？','',['dieciocho','diezyocho','deciocho','dieziocho'],0,['✓ dieciocho。','要寫 dieci-。','開頭是 dieci-。','z 要變 c。'],'dieciocho'),
+ Q('18 怎麼寫？','',['dieciocho','diezyocho','deciocho','dieziocho'],0,['✓ dieciocho。','要寫 dieci-。','開頭是 dieci-。','dieci- 的 z 要變 c：dieciocho（dieziocho 拼錯）。'],'dieciocho'),
 ]);
 
 /* ================= L3 ================= */
@@ -193,9 +193,9 @@ GA('L3-2','G3-2','tener ＝ 有','L3 講義：Tener (v) to have；問個人資�
  S('Tengo un perro.','我有一隻狗。','Tengo'),
  S('¿Tienes móvil?','你有手機嗎？','Tienes'),
  S('Pepe tiene una mesa.','Pepe 有一張桌子。','tiene'),
- Q('Yo ＿＿＿ dinero.','我有錢。',['tengo','teno','tienes','tiene'],0,['✓ yo → tengo（多一個 g）。','少了 g。','tienes 是「你」。','tiene 是他／她。']),
- Q('¿＿＿＿ tiempo ahora?','你現在有時間嗎？',['Tienes','Tenes','Tengo','Tiene'],0,['✓ 你 → tienes（e→ie）。','少了 ie。','tengo 是「我」。','tiene 是他／她／您。']),
- Q('María ＿＿＿ un coche.','María 有一台車。',['tiene','tienes','tengo','tene'],0,['✓ 她 → tiene。','tienes 是「你」。','tengo 是「我」。','少了 ie。']),
+ Q('Yo ＿＿＿ dinero.','我有錢。',['tengo','teno','tienes','tiene'],0,['✓ yo → tengo（多一個 g）。','tener 的「我」是 tengo，中間有 g（teno 不是字）。','tienes 是「你」。','tiene 是他／她。']),
+ Q('¿＿＿＿ tiempo ahora?','你現在有時間嗎？',['Tienes','Tenes','Tengo','Tiene'],0,['✓ 你 → tienes（e→ie）。','tener 的「你」是 tienes，e 要變 ie（tenes 不是字）。','tengo 是「我」。','tiene 是他／她／您。']),
+ Q('María ＿＿＿ un coche.','María 有一台車。',['tiene','tienes','tengo','tene'],0,['✓ 她 → tiene。','tienes 是「你」。','tengo 是「我」。','tener 的「她」是 tiene，e 要變 ie（tene 不是字）。']),
  Q('「我沒有錢。」','',['No tengo dinero.','Tengo no dinero.','No tienes dinero.','No tiene dinero.'],0,['✓ no＋tengo。','no 要在動詞前面。','tienes 是「你」。','tiene 是他／她。'],'No tengo dinero.'),
 ]);
 RX('G3-2a',/\b(tengo|tienes|tiene)\b/i);
@@ -205,7 +205,7 @@ GA('L3-2','G3-3','uno → un／una','L3 講義：uno + n. masculino → un perro
  S('¿Quieres pan? Sí, uno.','你要麵包嗎？要，一個。','uno'),
  S('Pepe trabaja en un bar.','Pepe 在一間酒吧工作。','un'),
  Q('Tengo ＿＿＿ perro.','我有一隻狗。',['un','uno','una','unos'],0,['✓ 陽性名詞前 → un。','uno 後面不能直接接名詞。','perro 是陽性。','unos 是複數。']),
- Q('¿Quieres pan? Sí, ＿＿＿.','你要麵包嗎？要，一個。',['uno','un','una','unos'],0,['✓ 後面沒有名詞 → uno。','un 後面一定要接名詞。','pan 是陽性。','只要一個。']),
+ Q('¿Quieres pan? Sí, ＿＿＿.','你要麵包嗎？要，一個。',['uno','un','una','unos'],0,['✓ 後面沒有名詞 → uno。','un 後面一定要接名詞。','pan 是陽性。','unos 是「一些（複數）」；這裡回答要一個 → uno。']),
  Q('Tengo ＿＿＿ hermana.','我有一個姊妹。',['una','un','uno','unas'],0,['✓ 陰性 → una。','un 是陽性。','uno 是陽性而且後面不能接名詞。','unas 是複數。']),
  Q('Tengo ＿＿＿ móvil.','我有一支手機。',['un','uno','una','el'],0,['✓ móvil 陽性 → un。','名詞前要用 un。','móvil 是陽性。','第一次提到用 un。']),
 ]);
@@ -244,9 +244,9 @@ GA('L3-5','G3-6','數字 20–200','L3 講義 Pág 30：Los números del 20 al 1
  S('Vivo en el número treinta y cinco.','我住在 35 號。','y'),
  Q('22 怎麼寫？','',['veintidós','veinte y dos','veintedós','veintidos'],0,['✓ 21–29 連成一個字，dós 有重音。','21–29 要連成一個字。','中間是 i 不是 e。','少了重音符號。'],'veintidós'),
  Q('45 怎麼寫？','',['cuarenta y cinco','cuarentaycinco','cuarentiocinco','cuatrenta y cinco'],0,['✓ 31 以後：十位 y 個位，分開寫。','31 以後要分開寫。','只有 21–29 才連起來。','40 是 cuarenta。'],'cuarenta y cinco'),
- Q('100 怎麼寫？','',['cien','ciento','cientos','cento'],0,['✓ 剛好 100 → cien。','ciento 用在 101–199（ciento uno）。','cientos 是「好幾百」。','拼錯。'],'cien'),
+ Q('100 怎麼寫？','',['cien','ciento','cientos','cento'],0,['✓ 剛好 100 → cien。','ciento 用在 101–199（ciento uno）。','cientos 是「好幾百」。','cento 拼錯，少了 i；剛好 100 是 cien。'],'cien'),
  Q('101 怎麼寫？','',['ciento uno','cien y uno','cien uno','ciento y uno'],0,['✓ ciento＋uno。','講義特別標出這是錯的。','要用 ciento。','百和個位中間不加 y。'],'ciento uno'),
- Q('70 怎麼寫？','',['setenta','sietenta','sesenta','setienta'],0,['✓ setenta。','不是 siete＋nta。','sesenta 是 60。','拼錯。'],'setenta'),
+ Q('70 怎麼寫？','',['setenta','sietenta','sesenta','setienta'],0,['✓ setenta。','不是 siete＋nta。','sesenta 是 60。','70 是 setenta，中間沒有 i（setienta 拼錯）。'],'setenta'),
 ]);
 
 GA('L3-6','G3-7','序數 primero、segundo…','L3 講義：Primero/a 1º/1ª、Piso、Planta',[
@@ -300,7 +300,7 @@ GA('L3-10','G3-10','疑問詞＋介系詞、quién、gustar','L3 講義：¿Cóm
  Q('¿＿＿＿ es María?','María 是誰？',['Quién','Qué','Cuál','Cómo'],0,['✓ 問人 → quién。','qué 問東西。','cuál 是「哪一個」。','¿Cómo es María? 是問「María 長怎樣／個性如何」。']),
  Q('¿＿＿＿ son tus profesores?','你的老師們是誰？',['Quiénes','Quién','Qué','Cuáles'],0,['✓ 問很多人 → quiénes。','son 是複數，要用 quiénes。','qué 問東西。','cuáles 是「哪些」，問人是誰用 quiénes。']),
  Q('＿＿＿ viajar.','我喜歡旅行。',['Me gusta','Yo gusto','Me gustas','Mi gusta'],0,['✓ Me gusta＋原形。','西文不說 yo gusto。','me gustas 是「我喜歡你」。','mi 是「我的」。']),
- Q('¿＿＿＿ hijos tienes?','你有幾個小孩？',['Cuántos','Cuántas','Cuánto','Qué'],0,['✓ hijos 陽性複數 → cuántos。','cuántas 是陰性。','少了複數。','問數量用 cuántos。']),
+ Q('¿＿＿＿ hijos tienes?','你有幾個小孩？',['Cuántos','Cuántas','Cuánto','Qué'],0,['✓ hijos 陽性複數 → cuántos。','cuántas 是陰性。','cuánto 是單數；hijos 是複數 → cuántos。','問數量用 cuántos。']),
 ]);
 RX('G3-10a',/¿\s*(en|de|con|a)\s+(qué|quién|dónde)\b|\bme gusta\b/i);
 
@@ -357,7 +357,7 @@ GA('L4-4','G4-4','所有格：mi／tu／su 和 mío／tuyo／suyo','L4 講義：
  S('Pepa es una amiga mía.','Pepa 是我的一個朋友（女）。','mía'),
  S('Mis libros.','我的書（複數）。','Mis'),
  Q('Pepa es una amiga ＿＿＿.','Pepa 是我的一個朋友。',['mía','mío','mi','mis'],0,['✓ amiga 陰性 → mía。','mío 配陽性。','mi 只能放在名詞前面。','mis 放名詞前、複數。']),
- Q('＿＿＿ libros','我的書（複數）',['Mis','Mi','Míos','Mías'],0,['✓ 放名詞前、複數 → mis。','少了複數。','míos 要放在名詞後面。','陰性複數而且放後面。']),
+ Q('＿＿＿ libros','我的書（複數）',['Mis','Mi','Míos','Mías'],0,['✓ 放名詞前、複數 → mis。','mi 是單數；libros 是複數 → mis。','míos 要放在名詞後面。','陰性複數而且放後面。']),
  Q('Este libro es ＿＿＿.','這本書是我的。',['mío','mi','mía','me'],0,['✓ 單獨當代名詞 → 長的 mío（libro 陽性）。','mi 後面一定要接名詞。','libro 是陽性。','me 是動詞前的小字。']),
  Q('¡Dios ＿＿＿!','我的天啊！',['mío','mi','mía','tuyo'],0,['✓ 固定說法 ¡Dios mío!','感嘆句要用長的放在後面。','Dios 是陽性。','是「我的」不是「你的」。']),
  Q('María y ＿＿＿ hermanos','María 和她的兄弟們',['sus','su','suyos','tus'],0,['✓ 她的＋複數名詞 → sus。','少了複數 -s。','suyos 要放在名詞後面。','tus 是「你的」。']),
@@ -371,7 +371,7 @@ GA('L4-6','G4-5','ir a ＋ 原形（要去做）、querer ＋ 原形','L4 講義
  S('Voy a tomar un café con leche.','我要喝一杯拿鐵。','a'),
  S('¿Qué quieres tomar?','你想喝什麼？','quieres'),
  Q('¿Qué ＿＿＿ a tomar?','你要喝什麼？',['vas','va','voy','ves'],0,['✓ tú → vas。','va 是他／她／您。','voy 是「我」。','ves 是 ver（看）。']),
- Q('Yo voy ＿＿＿ comer.','我要去吃。',['a','—（不加）','de','en'],0,['✓ ir a＋原形，a 不能少。','少了 a 是錯的。','de 不對。','en 不對。'],'Yo voy a comer.'),
+ Q('Yo voy ＿＿＿ comer.','我要去吃。',['a','—（不加）','de','en'],0,['✓ ir a＋原形，a 不能少。','少了 a 是錯的。','「要去做某事」是 ir a＋原形，用 a 不用 de：voy a comer。','「要去做某事」是 ir a＋原形，用 a 不用 en：voy a comer。'],'Yo voy a comer.'),
  Q('Pepe va a ＿＿＿ un café.','Pepe 要喝一杯咖啡。',['tomar','toma','tomas','tomo'],0,['✓ a 後面接原形動詞。','已經變化過了，不能用。','已經變化過了。','已經變化過了。']),
  Q('Yo ＿＿＿ a casa.','我要回家。',['voy','vo','va','vas'],0,['✓ yo → voy。','沒有這個字。','va 是他／她。','vas 是「你」。']),
  Q('¿Qué ＿＿＿ hacer ahora?','你現在想做什麼？',['quieres','quieres a','vas','quiero'],0,['✓ querer＋原形，不加 a。','querer 後面接原形不用 a（a 是用在人身上）。','vas 後面要有 a：vas a hacer。','quiero 是「我」。']),
@@ -386,10 +386,10 @@ GA('L5-1','G5-1','estar ＋ 婚姻狀態','L5 講義：Estar + estado civil',[
  S('Carmen está casada con Diego.','Carmen 跟 Diego 結婚了。','con'),
  S('Pepe se casa hoy.','Pepe 今天結婚。','se'),
  Q('María ＿＿＿ casada.','María 結婚了。',['está','es','esta','están'],0,['✓ 婚姻狀態 → estar：está。','講義用 estar＋estado civil。','少了重音符號。','están 是複數。']),
- Q('Ana está ＿＿＿.','Ana 離婚了。',['divorciada','divorciado','divorciadas','divorcia'],0,['✓ Ana 女生單數 → divorciada。','divorciado 是陽性。','複數。','divorcia 是動詞（她離婚中）。']),
+ Q('Ana está ＿＿＿.','Ana 離婚了。',['divorciada','divorciado','divorciadas','divorcia'],0,['✓ Ana 女生單數 → divorciada。','divorciado 是陽性。','divorciadas 是陰性複數；Ana 只有一個人 → divorciada。','divorcia 是動詞（她離婚中）。']),
  Q('Ángel y Sara ＿＿＿ solteros.','Ángel 和 Sara 都單身。',['están','está','son','estamos'],0,['✓ 兩個人＝ellos → están。','está 是單數。','講義用 estar。','estamos 是「我們」。']),
- Q('Ángel y Sara están ＿＿＿.','Ángel 和 Sara 都單身。',['solteros','solteras','soltero','soltera'],0,['✓ 一男一女 → 陽性複數 solteros。','男女混合要用陽性。','少了複數。','陰性單數。']),
- Q('Carmen está casada ＿＿＿ Diego.','Carmen 跟 Diego 結婚了。',['con','a','de','y'],0,['✓ 跟某人結婚 → casada con。','西文說 con，不說 a。','de 不對。','y 是「和」連接詞，不能放這裡。']),
+ Q('Ángel y Sara están ＿＿＿.','Ángel 和 Sara 都單身。',['solteros','solteras','soltero','soltera'],0,['✓ 一男一女 → 陽性複數 solteros。','男女混合要用陽性。','soltero 是單數；Ángel y Sara 是兩個人 → solteros。','soltera 是陰性單數；一男一女要用陽性複數 → solteros。']),
+ Q('Carmen está casada ＿＿＿ Diego.','Carmen 跟 Diego 結婚了。',['con','a','de','y'],0,['✓ 跟某人結婚 → casada con。','西文說 con，不說 a。','跟某人結婚用 con，不用 de：casada con Diego。','y 是「和」連接詞，不能放這裡。']),
 ]);
 RX('G5-1a',/\b(estoy|estás|está|están)\s+(solter|casad|divorciad|viud|separad|prometid)/i);
 
@@ -400,7 +400,7 @@ GA('L5-2','G5-2','tener ＋ 年齡、dedicarse a','L5 講義：Edad／años、De
  S('Tengo dieciocho años.','我十八歲。','Tengo'),
  S('¿A qué te dedicas?','你從事什麼工作？','dedicas'),
  Q('Yo ＿＿＿ veinte años.','我二十歲。',['tengo','soy','estoy','tiene'],0,['✓ 年齡用 tener。','西文不用 ser 說年齡。','estar 不能說年齡。','tiene 是他／她。']),
- Q('¿＿＿＿ años tienes?','你幾歲？',['Cuántos','Cuántas','Cuánto','Qué'],0,['✓ años 陽性複數 → cuántos。','años 是陽性。','少了複數。','¿Qué edad tienes? 才用 qué＋edad。']),
+ Q('¿＿＿＿ años tienes?','你幾歲？',['Cuántos','Cuántas','Cuánto','Qué'],0,['✓ años 陽性複數 → cuántos。','años 是陽性。','cuánto 是單數；años 是陽性複數 → cuántos。','¿Qué edad tienes? 才用 qué＋edad。']),
  Q('¿A qué te ＿＿＿?','你從事什麼？',['dedicas','dedico','dedica','dedicar'],0,['✓ te → tú → dedicas。','dedico 是「我」。','dedica 是他／她。','原形不能直接用。']),
  Q('Pepe ＿＿＿ treinta años.','Pepe 三十歲。',['tiene','es','tienes','está'],0,['✓ 他＋年齡 → tiene。','不用 ser。','tienes 是「你」。','不用 estar。']),
 ]);
@@ -414,9 +414,9 @@ GA('L5-3','G5-3','家人：陽性複數包含男女、mayor／menor','L5 講義�
  S('Soy hija única.','我是獨生女。','única'),
  S('Mis padres viven en Taipéi.','我爸媽住在台北。','padres'),
  Q('¿Tienes ＿＿＿?','你有兄弟姊妹嗎？（不分男女）',['hermanos','hermanas','hermano','hermanes'],0,['✓ 陽性複數包含男女。','hermanas 只問姊妹。','單數只問一個哥哥／弟弟。','沒有這個字。']),
- Q('Mis ＿＿＿ se llaman Juan y Lucía.','我的父母叫 Juan 和 Lucía。',['padres','madres','padre','pádres'],0,['✓ 爸爸＋媽媽 → los padres。','madres 是很多媽媽。','少了複數。','padres 沒有重音符號。']),
- Q('Tengo dos hermanas ＿＿＿.','我有兩個妹妹。',['menores','menor','menoras','menos'],0,['✓ 複數 → menores。','少了複數。','mayor／menor 沒有陰性 -a。','menos 是「比較少」。']),
- Q('Soy hija ＿＿＿.','我是獨生女。',['única','único','únicas','unica'],0,['✓ hija 陰性 → única。','único 配 hijo。','複數。','少了重音符號。']),
+ Q('Mis ＿＿＿ se llaman Juan y Lucía.','我的父母叫 Juan 和 Lucía。',['padres','madres','padre','pádres'],0,['✓ 爸爸＋媽媽 → los padres。','madres 是很多媽媽。','padre 是單數；mis 和兩個人（Juan y Lucía）都是複數 → padres（爸媽）。','padres 沒有重音符號。']),
+ Q('Tengo dos hermanas ＿＿＿.','我有兩個妹妹。',['menores','menor','menoras','menos'],0,['✓ 複數 → menores。','menor 是單數；dos hermanas 是複數 → menores。','mayor／menor 沒有陰性 -a。','menos 是「比較少」。']),
+ Q('Soy hija ＿＿＿.','我是獨生女。',['única','único','únicas','unica'],0,['✓ hija 陰性 → única。','único 配 hijo。','únicas 是陰性複數；我只有一個人 → única。','少了重音符號。']),
  Q('「哥哥」怎麼說？','',['hermano mayor','hermano menor','hermana mayor','hermanos mayor'],0,['✓ 年紀大的兄弟 → hermano mayor。','menor 是弟弟。','hermana 是姊姊。','單複數不一致。'],'hermano mayor'),
 ]);
 RX('G5-3a',/\b(los padres|hermanos|mayor(es)?|menor(es)?|únic[oa])\b/i);
@@ -426,10 +426,16 @@ GA('L5-4','G5-4','名詞複數：加 -s 還是 -es','L5 講義：Singular／Plur
  S('Tengo dos perras.','我有兩隻母狗。','perras'),
  S('Los profesores son españoles.','老師們是西班牙人。','españoles'),
  Q('profesor → ?','老師（複數）',['profesores','profesors','profesoras','profesoreses'],0,['✓ 子音結尾 → ＋es。','子音結尾不能只加 s。','profesoras 是女老師們。','多加了一次。'],'profesores'),
- Q('televisión → ?','電視（複數）',['televisiones','televisiónes','televisions','televisión'],0,['✓ ＋es，重音符號拿掉。','加 es 後不需要重音符號。','子音結尾要 ＋es。','少了複數。'],'televisiones'),
- Q('estudiante → ?','學生（複數）',['estudiantes','estudiantees','estudiantos','estudiante'],0,['✓ 母音 e 結尾 → ＋s。','母音結尾只加 s。','沒有這個字。','少了複數。'],'estudiantes'),
+ Q('televisión → ?','電視（複數）',['televisiones','televisiónes','televisions','televisión'],0,['✓ ＋es，重音符號拿掉。','加 es 後不需要重音符號。','子音結尾要 ＋es。','這是單數沒變；子音 n 結尾加 es，重音符號拿掉 → televisiones。'],'televisiones'),
+ Q('estudiante → ?','學生（複數）',['estudiantes','estudiantees','estudiantos','estudiante'],0,['✓ 母音 e 結尾 → ＋s。','母音結尾只加 s。','沒有這個字。','這是單數沒變；母音 e 結尾加 s → estudiantes。'],'estudiantes'),
  Q('universidad → ?','大學（複數）',['universidades','universidads','universidaes','universidadas'],0,['✓ 子音 d 結尾 → ＋es。','子音結尾要 ＋es。','不能拿掉 d。','不是加 as。'],'universidades'),
- Q('español → ?','西班牙人（陽性複數）',['españoles','españols','españolas','españoleses'],0,['✓ 子音 l → ＋es。','講義特別標出這是錯的。','españolas 是陰性複數。','多加了。'],'españoles'),
+ Q('español → ?','西班牙人（陽性複數）',['españoles','españols','españolas','españoleses'],0,['✓ 子音 l → ＋es。','講義特別標出這是錯的。','españolas 是陰性複數。','es 加了兩次；español 只加一次 es → españoles。'],'españoles'),
+ /* 12/28 01:51：反過來，複數 → 單數 */
+ Q('profesores → ?','老師（單數，男老師）',['profesor','profesore','profesors','profesora'],0,['✓ 去掉 es → profesor。','只去掉 s 不對：子音結尾的複數是加 es，要整個 es 拿掉。','沒有這個字。','profesora 是女老師；題目要男老師。'],'profesor'),
+ Q('televisiones → ?','電視（單數）',['televisión','televisione','television','televisiónes'],0,['✓ 去掉 es，重音符號要加回來 → televisión。','只去掉 s 不對：要整個 es 拿掉。','變回單數重音符號要加回來（-ión）。','這還是複數。'],'televisión'),
+ Q('estudiantes → ?','學生（單數）',['estudiante','estudiant','estudiantes','estudianta'],0,['✓ 母音 e 結尾的複數只加了 s，去掉 s → estudiante。','e 不能拿掉，複數只加了 s。','這還是複數。','estudiante 男女同形，沒有 estudianta。'],'estudiante'),
+ Q('universidades → ?','大學（單數）',['universidad','universidade','universida','universidads'],0,['✓ 去掉 es → universidad。','只去掉 s 不對：要整個 es 拿掉。','d 不能拿掉。','沒有這個字。'],'universidad'),
+ Q('españoles → ?','西班牙人（陽性單數）',['español','españole','española','españols'],0,['✓ 去掉 es → español。','只去掉 s 不對：子音 l 結尾的複數是加 es，要整個 es 拿掉。','española 是陰性單數。','沒有這個字（還多了 s）。'],'español'),
 ]);
 
 GA('L5-5','G5-5','六個人稱：nosotros／vosotros／ellos','L5 講義：Sujeto／Ser／Estar／Tener、mos-is-n',[
@@ -456,7 +462,7 @@ GA('L5-7','G5-6','del ＝ de ＋ el、al ＝ a ＋ el','L5 講義 Pág 51：De+e
  Q('la profesión ＿＿＿ marido','丈夫的職業',['del','de el','de la','al'],0,['✓ de＋el 一定合併成 del。','de el 要合併。','marido 是陽性，不用 la。','al 是 a＋el（到、給）。']),
  Q('Hablo ＿＿＿ profesor.','我跟老師說話。',['al','a el','a la','del'],0,['✓ a＋el → al。','要合併成 al。','profesor 是陽性。','del 是「的、從」。']),
  Q('la casa ＿＿＿ profesora','老師（女）的家',['de la','del','de el','al'],0,['✓ la 不合併：de la。','del 只配陽性 el。','profesora 陰性，用 la。','al 是 a＋el。']),
- Q('el teléfono ＿＿＿ jefe','老闆的電話',['del','de el','de','al'],0,['✓ de＋el jefe → del jefe。','要合併。','少了冠詞（特定的老闆）。','al 是 a＋el。']),
+ Q('el teléfono ＿＿＿ jefe','老闆的電話',['del','de el','de','al'],0,['✓ de＋el jefe → del jefe。','de 跟 el 碰在一起一定要合併成 del，不能分開寫。','少了冠詞（特定的老闆）。','al 是 a＋el。']),
 ]);
 RX('G5-6a',/\b(del|al)\b/i);
 
@@ -510,7 +516,7 @@ GA('L3-2','G3-12','el agua、el ama：陰性卻用 el','她問過：為什麼是
  Q('＿＿＿ agua','水',['el','la','los','un'],0,['✓ 開頭重音 a 的陰性字，單數用 el。','la agua 念起來卡，所以改 el。','los 是複數。','第一次提到才用 un（也是因為重音 a）。']),
  Q('＿＿＿ amas de casa','家庭主婦們',['las','los','el','la'],0,['✓ 複數就恢復陰性 las。','ama 是陰性，不用 los。','el 是單數。','la 是單數。']),
  Q('＿＿＿ amiga','（女）朋友',['la','el','lo','los'],0,['✓ a-MI-ga 重音不在開頭 → 照常 la。','只有開頭是重音 a 才換 el。','lo 不是冠詞。','los 是陽性複數。']),
- Q('el agua ＿＿＿','冷水',['fría','frío','fríos','frías'],0,['✓ agua 是陰性 → fría。','雖然用 el，agua 還是陰性。','複數。','agua 是單數。']),
+ Q('el agua ＿＿＿','冷水',['fría','frío','fríos','frías'],0,['✓ agua 是陰性 → fría。','雖然用 el，agua 還是陰性。','fríos 是陽性複數，錯兩個地方；agua 是陰性單數 → fría。','agua 是單數。']),
 ]);
 RX('G0-1a',/¿\s*dónde está\b|\b(tu|mi|su) trabajo\b/i);
 RX('G0-2a',/\b(tú|él|está|sí)\b/i);
@@ -558,7 +564,7 @@ GA('R1','G0-4','要配名詞：陰陽性、單複數','她問過：el agua fría
  Q('las aguas ＿＿＿','冷水（很多杯）',['frías','fría','fríos','frío'],0,['✓ 陰性複數 → frías。','複數要加 s。','agua 是陰性，不用 -os。','複數要加 s，而且要陰性。']),
  Q('＿＿＿ es Ana.','這是 Ana。',['Esta','Este','Esto','Está'],0,['✓ Ana 是女生 → esta。','este 介紹男生。','esto 用在不知道是什麼的東西。','está 是動詞「在」。']),
  Q('＿＿＿ es Alberto.','這是 Alberto。',['Este','Esta','Esto','Está'],0,['✓ Alberto 是男生 → este。','esta 介紹女生。','esto 用在不知道是什麼的東西。','está 是動詞「在」。']),
- Q('la ＿＿＿ secretaria','新來的秘書',['nueva','nuevo','nuevas','nuevos'],0,['✓ secretaria 是陰性單數 → nueva。','nuevo 配陽性。','secretaria 只有一個。','陽性複數。']),
+ Q('la ＿＿＿ secretaria','新來的秘書',['nueva','nuevo','nuevas','nuevos'],0,['✓ secretaria 是陰性單數 → nueva。','nuevo 配陽性。','secretaria 只有一個。','nuevos 是陽性複數；secretaria 是陰性單數 → nueva。']),
  Q('¿Qué tal ＿＿＿ día?','今天過得怎麼樣？',['el','la','los','las'],0,['✓ día 雖然是 -a 結尾，卻是陽性 → el día。','día 是例外，不用 la。','día 是單數。','día 是陽性單數。']),
  Q('Mis hermanas son ＿＿＿.','我的姊妹們是學生。',['estudiantes','estudiante','estudiantas','estudiantos'],0,['✓ 很多人 → 加 s：estudiantes（-nte 男女同形）。','主詞是複數，要加 s。','estudiante 男女同一個字，沒有 -a 形。','沒有這個字。']),
 ]);

@@ -174,7 +174,7 @@ G('L3-3b','L3-3','ser（是）與「是什麼職業」','L3 講義第 2 頁',[
  S('Pepe es un médico.','Pepe 是一位醫生。','un'),
  S('Pepa es una médica.','Pepa 是一位女醫生。','médica'),
  S('Pepe es un médico de NTU.','Pepe 是台大的醫生。','médico'),
- S('¿Qué es Pepe?','Pepe 是做什麼的？','es')
+ Object.assign(S('¿Qué es Pepe?','Pepe 是做什麼的？','es','¿Qué hace Pepe? 也是問職業，也算對；不過 hace 也可以是「Pepe 現在在做什麼」，講義用 es，考試寫 es 最保險。'),{alt:['hace']}) /* 12/28 10:01 */
 ]);
 G('L3-3c','L3-3','ser 的問答：是不是老師／學生','L3 講義第 2 頁',[
  S('¿Eres profesora?','你是老師嗎？','Eres'),
@@ -350,9 +350,9 @@ G('L3-7b','L3-7','estar（在）','L3 講義第 5 頁',[
  S('No sé.','我不知道。','sé','','Pepe está en el Mos Burger/no sé'),
  S('¿Estás en clase?','你在上課嗎？','clase'),
  S('¿Estás en casa?','你在家嗎？','casa'),
- S('No. Estoy en la universidad.','不，我在學校。','universidad'),
- S('¿Estás en la universidad?','你在學校嗎？','universidad'),
- S('Sí. Estoy en la uni.','是，我在學校。','Estoy','uni＝universidad 的口語縮寫','Sí. Estoy en la “uni”'),
+ S('No. Estoy en la universidad.','不，我在大學。','universidad'),
+ S('¿Estás en la universidad?','你在大學嗎？','universidad'),
+ S('Sí. Estoy en la uni.','是，我在大學。','Estoy','uni＝universidad 的口語縮寫','Sí. Estoy en la “uni”'),
  S('¿Está aquí Pepe?','Pepe 在這裡嗎？','aquí')
 ]);
 G('L3-7c','L3-7','¿Dónde está…? 與 ¿En qué…?','L3 講義第 5 頁',[
